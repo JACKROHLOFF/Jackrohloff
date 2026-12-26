@@ -1,21 +1,14 @@
 # Jack Rohloff
 
-I study political economy at the University of Southern California. I build Linux desktop software, test macOS app compatibility, and develop web tools.
+I study Political Economy and Applied Economics & Econometrics at the University of Southern California, with a minor in Business Finance. I build software for problems I run into: keeping track of money, getting into full classes, and running Mac apps on Linux.
 
-## Linux and macOS compatibility
+More at [jackrohloff.com](https://jackrohloff.com).
 
-<a href="https://github.com/JACKROHLOFF/poppyos"><img align="right" width="38%" alt="Illustrated preview of PoppyOS Appearance settings over California poppy petals" src="https://raw.githubusercontent.com/JACKROHLOFF/poppyos/main/docs/images/appearance.webp"></a>
+## Projects
 
-**[Parallax](https://github.com/JACKROHLOFF/Parallax)** tests how Mac apps behave on Linux. The [recorded runs of 73 apps](https://github.com/JACKROHLOFF/Parallax/tree/main/examples) let you compare which controls responded, which stopped working, and which changed between two experimental builds of Darling.
-
-**[PoppyOS](https://github.com/JACKROHLOFF/poppyos)** is my Hyprland desktop for NixOS. California wildflowers inspired its icons, wallpapers, and controls. The source preview includes Settings, Control Center, and live activities in the notch.
-
-**Darling research** focuses on the compatibility layer that runs macOS applications on Linux. I’m investigating shared memory, graphics object lifetimes, and how apps load versioned Core Data models. My work is experimental and separate from the [upstream Darling project](https://github.com/darlinghq/darling).
-
-<br clear="all">
-
-## Web tools
-
-**CoursePilot** redesigns Brightspace to bring course materials and assignments together on each class page.
-
-**Book Folding** turns a silhouette into a paper sculpture. Given an image and a book’s dimensions, it calculates where to fold each leaf so the image appears along the page edges.
+- **[Finances](https://github.com/JACKROHLOFF/Finances)**: a Mac app that puts bank, card, Venmo and PayPal activity in one encrypted ledger on your own computer.
+- **[OpenSeats](https://github.com/JACKROHLOFF/OpenSeats)**: watches full USC classes and alerts you when a seat opens.
+- **[Parallax](https://github.com/JACKROHLOFF/Parallax)**: tests Mac apps on Linux and measures whether a fix helped or broke something.
+- **[PoppyOS](https://github.com/JACKROHLOFF/poppyos)**: a Linux desktop with icons, wallpapers and controls drawn from California wildflowers.
+- **[CourseView](https://github.com/JACKROHLOFF/CourseView)**: a Chrome extension that puts USC coursework, deadlines and grades in one view.
+- **[Bookfold](https://github.com/JACKROHLOFF/Bookfold)**: turns a picture into a folding pattern that makes a sculpture from an old book.

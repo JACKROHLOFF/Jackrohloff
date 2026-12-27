@@ -1,6 +1,5 @@
 # Jack Rohloff
 
-I study Political Economy at the University of Southern California, with a minor in Business Finance. I build software for problems I run into.
 
 More at [jackrohloff.com](https://jackrohloff.com).
 
